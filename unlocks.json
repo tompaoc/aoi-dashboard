@@ -1,31 +1,11 @@
 {
-  "updated": "2026-11-28T01:14:55+00:00",
+  "updated": "2026-11-29T01:20:43+00:00",
   "days_ahead": 30,
   "rows": [
     {
-      "symbol": "B2",
-      "name": "B2 Buzz",
-      "days": 0.2,
-      "date": "2026-11-28",
-      "usd_m": 0.3,
-      "pct_supply": 1.63,
-      "big": true,
-      "category": "Uncategorized"
-    },
-    {
-      "symbol": "FF",
-      "name": "Falcon Finance",
-      "days": 0.9,
-      "date": "2026-11-28",
-      "usd_m": 7.3,
-      "pct_supply": 2.11,
-      "big": true,
-      "category": "ecosystem"
-    },
-    {
       "symbol": "L3",
       "name": "Layer3",
-      "days": 1.2,
+      "days": 0.2,
       "date": "2026-11-29",
       "usd_m": 0.0,
       "pct_supply": 1.16,
@@ -33,29 +13,39 @@
       "category": "insiders"
     },
     {
+      "symbol": "FF",
+      "name": "Falcon Finance",
+      "days": 0.3,
+      "date": "2026-11-29",
+      "usd_m": 5.4,
+      "pct_supply": 1.56,
+      "big": true,
+      "category": "insiders"
+    },
+    {
       "symbol": "ZORA",
       "name": "ZORA Protocol",
-      "days": 1.5,
+      "days": 0.5,
       "date": "2026-11-29",
       "usd_m": 0.2,
-      "pct_supply": 1.17,
+      "pct_supply": 1.18,
       "big": true,
       "category": "insiders"
     },
     {
       "symbol": "GRVT",
       "name": "Grvt",
-      "days": 1.6,
+      "days": 0.6,
       "date": "2026-11-29",
-      "usd_m": 9.8,
-      "pct_supply": 64.29,
+      "usd_m": 10.0,
+      "pct_supply": 64.69,
       "big": true,
       "category": "Uncategorized"
     },
     {
       "symbol": "FLX",
       "name": "FlowX Finance",
-      "days": 1.7,
+      "days": 0.7,
       "date": "2026-11-29",
       "usd_m": 0.0,
       "pct_supply": 1.17,
@@ -65,7 +55,7 @@
     {
       "symbol": "GUN",
       "name": "Gunz",
-      "days": 1.9,
+      "days": 0.9,
       "date": "2026-11-29",
       "usd_m": 0.1,
       "pct_supply": 1.68,
@@ -75,9 +65,9 @@
     {
       "symbol": "EIGEN",
       "name": "EigenCloud",
-      "days": 2.9,
+      "days": 1.9,
       "date": "2026-11-30",
-      "usd_m": 2.2,
+      "usd_m": 2.1,
       "pct_supply": 1.93,
       "big": true,
       "category": "privateSale"
@@ -85,9 +75,9 @@
     {
       "symbol": "M",
       "name": "MemeCore",
-      "days": 4.4,
+      "days": 3.4,
       "date": "2026-12-02",
-      "usd_m": 6.4,
+      "usd_m": 5.4,
       "pct_supply": 0.33,
       "big": false,
       "category": "insiders"
@@ -95,27 +85,27 @@
     {
       "symbol": "STO",
       "name": "StakeStone",
-      "days": 4.7,
+      "days": 3.7,
       "date": "2026-12-02",
       "usd_m": 0.2,
-      "pct_supply": 3.97,
+      "pct_supply": 3.99,
       "big": true,
       "category": "privateSale"
     },
     {
       "symbol": "WET",
       "name": "HumidiFi",
-      "days": 5.2,
+      "days": 4.2,
       "date": "2026-12-03",
-      "usd_m": 3.0,
-      "pct_supply": 34.84,
+      "usd_m": 2.8,
+      "pct_supply": 34.83,
       "big": true,
       "category": "insiders"
     },
     {
       "symbol": "PNT",
       "name": "Pheasant Network",
-      "days": 5.9,
+      "days": 4.9,
       "date": "2026-12-04",
       "usd_m": 0.4,
       "pct_supply": 18.97,
@@ -125,9 +115,9 @@
     {
       "symbol": "STABLE",
       "name": "Stable",
-      "days": 10.2,
+      "days": 9.2,
       "date": "2026-12-08",
-      "usd_m": 21.8,
+      "usd_m": 21.2,
       "pct_supply": 4.94,
       "big": true,
       "category": "insiders"
@@ -135,7 +125,7 @@
     {
       "symbol": "AGI",
       "name": "Delysium",
-      "days": 12.2,
+      "days": 11.2,
       "date": "2026-12-10",
       "usd_m": 0.1,
       "pct_supply": 1.32,
@@ -145,12 +135,22 @@
     {
       "symbol": "ME",
       "name": "Magic Eden",
-      "days": 12.4,
+      "days": 11.4,
       "date": "2026-12-10",
-      "usd_m": 0.3,
+      "usd_m": 0.2,
       "pct_supply": 1.09,
       "big": true,
       "category": "insiders"
+    },
+    {
+      "symbol": "SOL",
+      "name": "Solana",
+      "days": 12.5,
+      "date": "2026-12-11",
+      "usd_m": 27.7,
+      "pct_supply": 0.07,
+      "big": false,
+      "category": ""
     }
   ]
 }

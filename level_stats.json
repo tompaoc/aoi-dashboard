@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T01:25:13+00:00",
+  "updated": "2026-12-01T01:19:33+00:00",
   "method": "swing-pivot reject/overshoot, Daily, WIN=10",
   "assets": {
     "BTCUSDT": {
@@ -30,13 +30,13 @@
     }
   },
   "ALL": {
-    "n_interactions": 5072,
-    "n_reject": 3904,
+    "n_interactions": 5078,
+    "n_reject": 3910,
     "n_break": 1168,
     "reject_rate": 0.77,
-    "overshoot_median": 4.77,
-    "overshoot_p75": 9.69,
-    "overshoot_p90": 15.66,
-    "n_overshoot": 3565
+    "overshoot_median": 4.75,
+    "overshoot_p75": 9.68,
+    "overshoot_p90": 15.65,
+    "n_overshoot": 3571
   }
 }

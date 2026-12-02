@@ -1,28 +1,10 @@
 {
-  "updated": "2026-12-01T01:19:24+00:00",
+  "updated": "2026-12-02T01:18:31+00:00",
   "days_ahead": 30,
   "events": [
     {
-      "date": "2026-12-01",
-      "days": 0,
-      "code": "ISM",
-      "label": "ISM ภาคผลิต",
-      "forecast": 55,
-      "previous": 55.5,
-      "imminent": true
-    },
-    {
-      "date": "2026-12-01",
-      "days": 0,
-      "code": "JOLTS",
-      "label": "JOLTs ตำแหน่งงาน",
-      "forecast": 7.45,
-      "previous": 7.523,
-      "imminent": true
-    },
-    {
       "date": "2026-12-03",
-      "days": 2,
+      "days": 1,
       "code": "ISM",
       "label": "ISM ภาคบริการ",
       "forecast": 54.5,
@@ -31,16 +13,16 @@
     },
     {
       "date": "2026-12-04",
-      "days": 3,
+      "days": 2,
       "code": "NFP",
       "label": "Non-Farm จ้างงาน",
       "forecast": 90,
       "previous": 165,
-      "imminent": false
+      "imminent": true
     },
     {
       "date": "2026-12-10",
-      "days": 9,
+      "days": 8,
       "code": "CPI",
       "label": "CPI เงินเฟ้อ",
       "forecast": 0.2,
@@ -49,7 +31,7 @@
     },
     {
       "date": "2026-12-15",
-      "days": 14,
+      "days": 13,
       "code": "PPI",
       "label": "PPI ราคาผู้ผลิต",
       "forecast": null,
@@ -58,7 +40,7 @@
     },
     {
       "date": "2026-12-16",
-      "days": 15,
+      "days": 14,
       "code": "RETAIL",
       "label": "ยอดค้าปลีก",
       "forecast": null,
@@ -67,11 +49,20 @@
     },
     {
       "date": "2026-12-23",
-      "days": 22,
+      "days": 21,
       "code": "GDP",
       "label": "GDP",
       "forecast": null,
       "previous": 2.2,
+      "imminent": false
+    },
+    {
+      "date": "2026-12-23",
+      "days": 21,
+      "code": "PCE",
+      "label": "Core PCE (Fed ดูตัวนี้)",
+      "forecast": null,
+      "previous": 0.3,
       "imminent": false
     }
   ]

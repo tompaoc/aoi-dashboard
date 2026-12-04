@@ -1,11 +1,7 @@
 {
-  "updated": "2026-12-03T01:21:48+00:00",
+  "updated": "2026-12-04T01:27:14+00:00",
   "etf": {
     "recent": [
-      {
-        "date": "18 Nov 2026",
-        "flow": -306.5
-      },
       {
         "date": "19 Nov 2026",
         "flow": -582.3
@@ -40,23 +36,27 @@
       },
       {
         "date": "02 Dec 2026",
-        "flow": -14.4
+        "flow": 190.2
+      },
+      {
+        "date": "03 Dec 2026",
+        "flow": -91.6
       }
     ],
     "latest": {
-      "date": "02 Dec 2026",
-      "flow": -14.4
+      "date": "03 Dec 2026",
+      "flow": -91.6
     },
-    "consec_outflow": 11,
+    "consec_outflow": 1,
     "outflow": true
   },
   "btcd": {
-    "btcd": 57.61,
-    "status": "alt-favorable",
-    "note": "< 58% — เงินเริ่มเข้า alts",
+    "btcd": 55.43,
+    "status": "alt-strong",
+    "note": "< 56% — จังหวะ alts shoot แรง (เกณฑ์ครู)",
     "chg7": null,
     "n_hist": 1,
-    "total2": 0.873,
+    "total2": 0.855,
     "total2_chg7": null,
     "rotation": null,
     "ma10": null,
@@ -66,11 +66,11 @@
   "event": {
     "name": "FOMC (ดอกเบี้ย)",
     "date": "2026-12-09",
-    "days": 6,
+    "days": 5,
     "note": "ก่อน event = สภาพคล่องสูง/ผันผวน — 'กำไรเกิดแล้วต้องรักษา' (ครู)"
   },
   "vix": {
-    "vix": 18.38,
+    "vix": 18.46,
     "status": "mid",
     "note": "🟡 กลางๆ (14-20)",
     "trend": "↓ คลายกังวล"

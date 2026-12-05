@@ -1,11 +1,7 @@
 {
-  "updated": "2026-12-04T01:27:14+00:00",
+  "updated": "2026-12-05T01:17:25+00:00",
   "etf": {
     "recent": [
-      {
-        "date": "19 Nov 2026",
-        "flow": -582.3
-      },
       {
         "date": "20 Nov 2026",
         "flow": -669.2
@@ -40,23 +36,27 @@
       },
       {
         "date": "03 Dec 2026",
-        "flow": -91.6
+        "flow": -715.6
+      },
+      {
+        "date": "04 Dec 2026",
+        "flow": -7.3
       }
     ],
     "latest": {
-      "date": "03 Dec 2026",
-      "flow": -91.6
+      "date": "04 Dec 2026",
+      "flow": -7.3
     },
-    "consec_outflow": 1,
+    "consec_outflow": 2,
     "outflow": true
   },
   "btcd": {
-    "btcd": 55.43,
+    "btcd": 53.44,
     "status": "alt-strong",
     "note": "< 56% — จังหวะ alts shoot แรง (เกณฑ์ครู)",
     "chg7": null,
     "n_hist": 1,
-    "total2": 0.855,
+    "total2": 0.789,
     "total2_chg7": null,
     "rotation": null,
     "ma10": null,
@@ -66,13 +66,13 @@
   "event": {
     "name": "FOMC (ดอกเบี้ย)",
     "date": "2026-12-09",
-    "days": 5,
+    "days": 4,
     "note": "ก่อน event = สภาพคล่องสูง/ผันผวน — 'กำไรเกิดแล้วต้องรักษา' (ครู)"
   },
   "vix": {
-    "vix": 18.46,
-    "status": "mid",
-    "note": "🟡 กลางๆ (14-20)",
+    "vix": 21.67,
+    "status": "elevated",
+    "note": "🟠 VIX 20-30 → อย่า short (หุ้นเริ่มกลัว crypto มักเด้งสวน — เกณฑ์ครู)",
     "trend": "↓ คลายกังวล"
   },
   "funding": null

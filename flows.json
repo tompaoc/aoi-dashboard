@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T01:17:25+00:00",
+  "updated": "2026-12-06T01:18:33+00:00",
   "etf": {
     "recent": [
       {
@@ -40,23 +40,23 @@
       },
       {
         "date": "04 Dec 2026",
-        "flow": -7.3
+        "flow": -535.7
       }
     ],
     "latest": {
       "date": "04 Dec 2026",
-      "flow": -7.3
+      "flow": -535.7
     },
     "consec_outflow": 2,
     "outflow": true
   },
   "btcd": {
-    "btcd": 53.44,
+    "btcd": 52.86,
     "status": "alt-strong",
     "note": "< 56% — จังหวะ alts shoot แรง (เกณฑ์ครู)",
     "chg7": null,
     "n_hist": 1,
-    "total2": 0.789,
+    "total2": 0.777,
     "total2_chg7": null,
     "rotation": null,
     "ma10": null,
@@ -66,7 +66,7 @@
   "event": {
     "name": "FOMC (ดอกเบี้ย)",
     "date": "2026-12-09",
-    "days": 4,
+    "days": 3,
     "note": "ก่อน event = สภาพคล่องสูง/ผันผวน — 'กำไรเกิดแล้วต้องรักษา' (ครู)"
   },
   "vix": {

@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-05T01:20:24+00:00",
+  "updated": "2026-12-06T01:21:05+00:00",
   "regime": "bear",
-  "scanned": 72,
+  "scanned": 82,
   "flip": false,
   "setups": [
     {
-      "symbol": "ACTUSDT",
+      "symbol": "HBARUSDT",
       "dir": "SHORT",
       "rr": 2.0,
-      "rsi7": 50.31203761603236,
-      "entry": 0.00797,
-      "stop": 0.009558664586688456,
-      "target": 0.0047926708266230866,
-      "risk": 19.933056294710873,
+      "rsi7": 51.30104963427909,
+      "entry": 0.05209,
+      "stop": 0.05899859483081254,
+      "target": 0.038272810338374916,
+      "risk": 13.262804436192246,
       "score": 7,
       "with_regime": true,
-      "trail": 75,
+      "trail": 25,
       "bars_ago": 0,
       "still": true,
       "chasing": false,
-      "rs": -13.4,
-      "d75": 14.2,
+      "rs": -0.1,
+      "d75": 27.5,
       "reason": null
     }
   ]

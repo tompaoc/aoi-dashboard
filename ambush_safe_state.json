@@ -2,16 +2,16 @@
   "name": "SAFE · spot long-only 1x",
   "inception": "2026-07-01",
   "capital": 10000.0,
-  "as_of": "2026-12-05",
-  "mvrv_now": 1.0106494025130808,
+  "as_of": "2026-12-06",
+  "mvrv_now": 0.8676374694120608,
   "gate_open": true,
-  "realized": 419.63,
-  "unrealized": -457.51,
-  "equity": 9962.12,
-  "ret_pct": -0.38,
-  "max_dd_pct": 4.4,
+  "realized": 433.27,
+  "unrealized": -933.92,
+  "equity": 9499.34,
+  "ret_pct": -5.01,
+  "max_dd_pct": 7.5,
   "max_notional": 6700.0,
-  "notional": 3580.0,
+  "notional": 4180.0,
   "liquidated": null,
   "coins": 16,
   "note": "AMBUSH paper sleeve — ไม่ใช่เงินจริง · แยกจาก 90-day gate",
@@ -960,7 +960,14 @@
       "realized": 419.63,
       "unrealized": -457.51,
       "dd": 4.4
+    },
+    {
+      "date": "2026-12-06",
+      "equity": 9499.34,
+      "realized": 433.27,
+      "unrealized": -933.92,
+      "dd": 7.5
     }
   ],
-  "last_tick": "2026-12-05 01:16"
+  "last_tick": "2026-12-06 01:17"
 }

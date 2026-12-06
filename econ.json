@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-05T01:17:27+00:00",
+  "updated": "2026-12-06T01:18:35+00:00",
   "days_ahead": 30,
   "events": [
     {
       "date": "2026-12-10",
-      "days": 5,
+      "days": 4,
       "code": "CPI",
       "label": "CPI เงินเฟ้อ",
       "forecast": 0.2,
@@ -13,7 +13,7 @@
     },
     {
       "date": "2026-12-15",
-      "days": 10,
+      "days": 9,
       "code": "PPI",
       "label": "PPI ราคาผู้ผลิต",
       "forecast": null,
@@ -22,7 +22,7 @@
     },
     {
       "date": "2026-12-16",
-      "days": 11,
+      "days": 10,
       "code": "RETAIL",
       "label": "ยอดค้าปลีก",
       "forecast": null,
@@ -31,7 +31,7 @@
     },
     {
       "date": "2026-12-23",
-      "days": 18,
+      "days": 17,
       "code": "GDP",
       "label": "GDP",
       "forecast": null,
@@ -40,11 +40,20 @@
     },
     {
       "date": "2026-12-23",
-      "days": 18,
+      "days": 17,
       "code": "PCE",
       "label": "Core PCE (Fed ดูตัวนี้)",
       "forecast": null,
       "previous": 0.3,
+      "imminent": false
+    },
+    {
+      "date": "2027-01-04",
+      "days": 29,
+      "code": "ISM",
+      "label": "ISM ภาคบริการ",
+      "forecast": null,
+      "previous": 55.8,
       "imminent": false
     }
   ]

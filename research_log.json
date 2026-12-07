@@ -5248,6 +5248,46 @@
       "week": "0/3",
       "stage": "🔴 ก่อนด่าน 1 — ราคายังใต"
     },
+    "main_regime": null,
+    "fwd_btc": 46167.0,
+    "fwd_toward_maxpain": true,
+    "fwd_wall": "no_touch"
+  },
+  {
+    "date": "2026-12-07",
+    "btc": 46167.0,
+    "oi": {
+      "call_wall": 80000,
+      "put_wall": 45000,
+      "max_pain": 65000,
+      "dist_call_pct": 73.3,
+      "dist_put_pct": -2.5,
+      "dist_mp_pct": 40.8,
+      "grow_top": [
+        {
+          "strike": 45000,
+          "oi": 7510,
+          "delta": 5265
+        }
+      ]
+    },
+    "iv_hv": {
+      "spread": -31.6,
+      "state": "cheap"
+    },
+    "cage": {
+      "sup": 45000,
+      "res": 60000,
+      "zone": "ชิดรับล่าง",
+      "pos_pct": 8,
+      "block_pct": 32.5,
+      "days": 18.3
+    },
+    "aoi": {
+      "bias": "bear",
+      "week": "0/3",
+      "stage": "🔴 ก่อนด่าน 1 — ราคายังใต"
+    },
     "main_regime": null
   }
 ]

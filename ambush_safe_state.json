@@ -2,13 +2,13 @@
   "name": "SAFE · spot long-only 1x",
   "inception": "2026-07-01",
   "capital": 10000.0,
-  "as_of": "2026-12-09",
-  "mvrv_now": 0.9231353267223142,
+  "as_of": "2026-12-10",
+  "mvrv_now": 0.9200855824067171,
   "gate_open": true,
-  "realized": 459.43,
-  "unrealized": -695.59,
-  "equity": 9763.84,
-  "ret_pct": -2.36,
+  "realized": 466.63,
+  "unrealized": -679.34,
+  "equity": 9787.29,
+  "ret_pct": -2.13,
   "max_dd_pct": 8.3,
   "max_notional": 6700.0,
   "notional": 3420.0,
@@ -988,7 +988,14 @@
       "realized": 459.43,
       "unrealized": -695.59,
       "dd": 8.3
+    },
+    {
+      "date": "2026-12-10",
+      "equity": 9787.29,
+      "realized": 466.63,
+      "unrealized": -679.34,
+      "dd": 8.3
     }
   ],
-  "last_tick": "2026-12-09 01:19"
+  "last_tick": "2026-12-10 01:18"
 }

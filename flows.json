@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T01:22:28+00:00",
+  "updated": "2026-12-11T01:46:13+00:00",
   "etf": {
     "recent": [
       {
@@ -40,23 +40,23 @@
       },
       {
         "date": "10 Dec 2026",
-        "flow": -41.4
+        "flow": -86.3
       }
     ],
     "latest": {
       "date": "10 Dec 2026",
-      "flow": -41.4
+      "flow": -86.3
     },
     "consec_outflow": 1,
     "outflow": true
   },
   "btcd": {
-    "btcd": 54.29,
+    "btcd": 54.24,
     "status": "alt-strong",
     "note": "< 56% — จังหวะ alts shoot แรง (เกณฑ์ครู)",
     "chg7": null,
     "n_hist": 1,
-    "total2": 0.802,
+    "total2": 0.799,
     "total2_chg7": null,
     "rotation": null,
     "ma10": null,

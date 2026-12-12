@@ -1,11 +1,7 @@
 {
-  "updated": "2026-12-11T01:46:13+00:00",
+  "updated": "2026-12-12T01:20:53+00:00",
   "etf": {
     "recent": [
-      {
-        "date": "27 Nov 2026",
-        "flow": -389.0
-      },
       {
         "date": "30 Nov 2026",
         "flow": -423.5
@@ -40,23 +36,27 @@
       },
       {
         "date": "10 Dec 2026",
-        "flow": -86.3
+        "flow": -40.8
+      },
+      {
+        "date": "11 Dec 2026",
+        "flow": 0.0
       }
     ],
     "latest": {
-      "date": "10 Dec 2026",
-      "flow": -86.3
+      "date": "11 Dec 2026",
+      "flow": 0.0
     },
-    "consec_outflow": 1,
-    "outflow": true
+    "consec_outflow": 0,
+    "outflow": false
   },
   "btcd": {
-    "btcd": 54.24,
+    "btcd": 54.22,
     "status": "alt-strong",
     "note": "< 56% — จังหวะ alts shoot แรง (เกณฑ์ครู)",
     "chg7": null,
     "n_hist": 1,
-    "total2": 0.799,
+    "total2": 0.801,
     "total2_chg7": null,
     "rotation": null,
     "ma10": null,
@@ -65,7 +65,7 @@
   },
   "event": null,
   "vix": {
-    "vix": 26.23,
+    "vix": 23.25,
     "status": "elevated",
     "note": "🟠 VIX 20-30 → อย่า short (หุ้นเริ่มกลัว crypto มักเด้งสวน — เกณฑ์ครู)",
     "trend": "↑ กังวลเพิ่ม"

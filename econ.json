@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-11T01:46:14+00:00",
+  "updated": "2026-12-12T01:20:55+00:00",
   "days_ahead": 30,
   "events": [
     {
       "date": "2026-12-15",
-      "days": 4,
+      "days": 3,
       "code": "PPI",
       "label": "PPI ราคาผู้ผลิต",
       "forecast": -0.1,
@@ -13,7 +13,7 @@
     },
     {
       "date": "2026-12-16",
-      "days": 5,
+      "days": 4,
       "code": "RETAIL",
       "label": "ยอดค้าปลีก",
       "forecast": null,
@@ -22,7 +22,7 @@
     },
     {
       "date": "2026-12-23",
-      "days": 12,
+      "days": 11,
       "code": "GDP",
       "label": "GDP",
       "forecast": null,
@@ -31,7 +31,7 @@
     },
     {
       "date": "2026-12-23",
-      "days": 12,
+      "days": 11,
       "code": "PCE",
       "label": "Core PCE (Fed ดูตัวนี้)",
       "forecast": 0.2,
@@ -40,7 +40,7 @@
     },
     {
       "date": "2027-01-04",
-      "days": 24,
+      "days": 23,
       "code": "ISM",
       "label": "ISM ภาคผลิต",
       "forecast": null,
@@ -49,7 +49,7 @@
     },
     {
       "date": "2027-01-05",
-      "days": 25,
+      "days": 24,
       "code": "JOLTS",
       "label": "JOLTs ตำแหน่งงาน",
       "forecast": null,
@@ -58,7 +58,7 @@
     },
     {
       "date": "2027-01-06",
-      "days": 26,
+      "days": 25,
       "code": "ISM",
       "label": "ISM ภาคบริการ",
       "forecast": null,
@@ -67,7 +67,7 @@
     },
     {
       "date": "2027-01-08",
-      "days": 28,
+      "days": 27,
       "code": "NFP",
       "label": "Non-Farm จ้างงาน",
       "forecast": null,

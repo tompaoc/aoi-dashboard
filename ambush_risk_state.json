@@ -2,16 +2,16 @@
   "name": "RISK · futures L+S 3x",
   "inception": "2026-07-01",
   "capital": 10000.0,
-  "as_of": "2026-12-13",
-  "mvrv_now": 0.9188892446463863,
+  "as_of": "2026-12-14",
+  "mvrv_now": 0.9339439797523627,
   "gate_open": true,
-  "realized": 146.8,
-  "unrealized": -410.73,
-  "equity": 9736.07,
-  "ret_pct": -2.64,
+  "realized": 157.04,
+  "unrealized": -405.02,
+  "equity": 9752.02,
+  "ret_pct": -2.48,
   "max_dd_pct": 8.1,
   "max_notional": 7720.0,
-  "notional": 2600.0,
+  "notional": 3080.0,
   "liquidated": null,
   "coins": 16,
   "note": "AMBUSH paper sleeve — ไม่ใช่เงินจริง · แยกจาก 90-day gate",
@@ -1016,7 +1016,14 @@
       "realized": 146.8,
       "unrealized": -410.73,
       "dd": 8.1
+    },
+    {
+      "date": "2026-12-14",
+      "equity": 9752.02,
+      "realized": 157.04,
+      "unrealized": -405.02,
+      "dd": 8.1
     }
   ],
-  "last_tick": "2026-12-13 01:28"
+  "last_tick": "2026-12-14 01:19"
 }

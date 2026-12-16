@@ -5609,38 +5609,38 @@
       "stage": "🔴 ก่อนด่าน 1 — ราคายังใต"
     },
     "main_regime": null,
-    "fwd_btc": 44583.0,
+    "fwd_btc": 44467.0,
     "fwd_toward_maxpain": false,
     "fwd_wall": "broke_sup"
   },
   {
     "date": "2026-12-16",
-    "btc": 44583.0,
+    "btc": 44467.0,
     "oi": {
       "call_wall": 80000,
       "put_wall": 40000,
       "max_pain": 62000,
-      "dist_call_pct": 79.4,
-      "dist_put_pct": -10.3,
-      "dist_mp_pct": 39.1,
+      "dist_call_pct": 79.9,
+      "dist_put_pct": -10.0,
+      "dist_mp_pct": 39.4,
       "grow_top": [
         {
-          "strike": 45000,
-          "oi": 6993,
-          "delta": 4748
+          "strike": 44000,
+          "oi": 4596,
+          "delta": 4596
         }
       ]
     },
     "iv_hv": {
-      "spread": -1.2,
+      "spread": 2.2,
       "state": "fair"
     },
     "cage": {
       "sup": 40000,
       "res": 60000,
       "zone": "กลางกรอบ",
-      "pos_pct": 23,
-      "block_pct": 44.8,
+      "pos_pct": 22,
+      "block_pct": 45.1,
       "days": 9.3
     },
     "aoi": {

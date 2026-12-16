@@ -2,16 +2,16 @@
   "name": "YOLO · futures L+S 10x (ไม่มี SL)",
   "inception": "2026-07-01",
   "capital": 10000.0,
-  "as_of": "2026-12-15",
-  "mvrv_now": 0.9372953385987094,
+  "as_of": "2026-12-16",
+  "mvrv_now": 0.8989205527265965,
   "gate_open": true,
-  "realized": 1249.44,
-  "unrealized": -26.12,
-  "equity": 11223.32,
-  "ret_pct": 12.23,
+  "realized": 1263.8,
+  "unrealized": -40.25,
+  "equity": 11223.56,
+  "ret_pct": 12.24,
   "max_dd_pct": 21.7,
   "max_notional": 8020.0,
-  "notional": 1100.0,
+  "notional": 1720.0,
   "liquidated": null,
   "coins": 16,
   "note": "AMBUSH paper sleeve — ไม่ใช่เงินจริง · แยกจาก 90-day gate",
@@ -1030,7 +1030,14 @@
       "realized": 1249.44,
       "unrealized": -26.12,
       "dd": 21.7
+    },
+    {
+      "date": "2026-12-16",
+      "equity": 11223.56,
+      "realized": 1263.8,
+      "unrealized": -40.25,
+      "dd": 21.7
     }
   ],
-  "last_tick": "2026-12-15 01:18"
+  "last_tick": "2026-12-16 01:20"
 }

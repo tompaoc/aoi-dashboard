@@ -1,41 +1,11 @@
 {
-  "updated": "2026-12-16T01:47:28+00:00",
+  "updated": "2026-12-17T01:15:38+00:00",
   "days_ahead": 30,
   "rows": [
     {
-      "symbol": "VANA",
-      "name": "Vana",
-      "days": 0.4,
-      "date": "2026-12-16",
-      "usd_m": 2.0,
-      "pct_supply": 10.41,
-      "big": true,
-      "category": "ecosystem"
-    },
-    {
-      "symbol": "IR",
-      "name": "Infrared Finance",
-      "days": 0.9,
-      "date": "2026-12-17",
-      "usd_m": 0.0,
-      "pct_supply": 4.88,
-      "big": true,
-      "category": "privateSale"
-    },
-    {
-      "symbol": "RBNT",
-      "name": "Redbelly Network",
-      "days": 0.9,
-      "date": "2026-12-17",
-      "usd_m": 0.1,
-      "pct_supply": 1.65,
-      "big": true,
-      "category": ""
-    },
-    {
       "symbol": "RE",
       "name": "Re",
-      "days": 1.5,
+      "days": 0.6,
       "date": "2026-12-17",
       "usd_m": 1.1,
       "pct_supply": 4.44,
@@ -45,7 +15,7 @@
     {
       "symbol": "STREAM",
       "name": "Streamflow",
-      "days": 2.9,
+      "days": 1.9,
       "date": "2026-12-19",
       "usd_m": 0.0,
       "pct_supply": 1.18,
@@ -55,19 +25,19 @@
     {
       "symbol": "KAITO",
       "name": "Kaito",
-      "days": 3.5,
+      "days": 2.6,
       "date": "2026-12-19",
       "usd_m": 0.7,
-      "pct_supply": 2.94,
+      "pct_supply": 2.97,
       "big": true,
       "category": "insiders"
     },
     {
       "symbol": "ZRO",
       "name": "LayerZero",
-      "days": 4.0,
+      "days": 3.1,
       "date": "2026-12-20",
-      "usd_m": 6.4,
+      "usd_m": 7.0,
       "pct_supply": 1.62,
       "big": true,
       "category": "insiders"
@@ -75,19 +45,19 @@
     {
       "symbol": "LMTS",
       "name": "Limitless Exchange",
-      "days": 6.0,
+      "days": 5.1,
       "date": "2026-12-22",
       "usd_m": 0.1,
-      "pct_supply": 6.3,
+      "pct_supply": 6.33,
       "big": true,
       "category": "privateSale"
     },
     {
       "symbol": "GRAM",
       "name": "TON",
-      "days": 7.0,
+      "days": 6.1,
       "date": "2026-12-23",
-      "usd_m": 25.5,
+      "usd_m": 26.8,
       "pct_supply": 1.25,
       "big": true,
       "category": ""
@@ -95,19 +65,19 @@
     {
       "symbol": "H",
       "name": "Humanity",
-      "days": 7.8,
+      "days": 6.8,
       "date": "2026-12-23",
       "usd_m": 0.5,
-      "pct_supply": 4.86,
+      "pct_supply": 4.91,
       "big": true,
       "category": "insiders"
     },
     {
       "symbol": "MON",
       "name": "Monad",
-      "days": 8.6,
+      "days": 7.6,
       "date": "2026-12-24",
-      "usd_m": 3.0,
+      "usd_m": 2.9,
       "pct_supply": 1.58,
       "big": true,
       "category": "privateSale"
@@ -115,7 +85,7 @@
     {
       "symbol": "XPL",
       "name": "Plasma",
-      "days": 9.5,
+      "days": 8.5,
       "date": "2026-12-25",
       "usd_m": 2.1,
       "pct_supply": 1.78,
@@ -125,7 +95,7 @@
     {
       "symbol": "LVL",
       "name": "Level Finance",
-      "days": 9.7,
+      "days": 8.7,
       "date": "2026-12-25",
       "usd_m": 0.0,
       "pct_supply": 19.14,
@@ -135,9 +105,9 @@
     {
       "symbol": "KNTQ",
       "name": "Kinetiq",
-      "days": 11.6,
+      "days": 10.6,
       "date": "2026-12-27",
-      "usd_m": 1.6,
+      "usd_m": 1.7,
       "pct_supply": 2.6,
       "big": true,
       "category": "insiders"
@@ -145,12 +115,42 @@
     {
       "symbol": "B2",
       "name": "B2 Buzz",
-      "days": 12.7,
+      "days": 11.7,
       "date": "2026-12-28",
-      "usd_m": 0.2,
+      "usd_m": 0.3,
       "pct_supply": 1.64,
       "big": true,
       "category": "Uncategorized"
+    },
+    {
+      "symbol": "FF",
+      "name": "Falcon Finance",
+      "days": 12.3,
+      "date": "2026-12-29",
+      "usd_m": 3.1,
+      "pct_supply": 2.01,
+      "big": true,
+      "category": "ecosystem"
+    },
+    {
+      "symbol": "L3",
+      "name": "Layer3",
+      "days": 12.6,
+      "date": "2026-12-29",
+      "usd_m": 0.0,
+      "pct_supply": 1.13,
+      "big": true,
+      "category": "insiders"
+    },
+    {
+      "symbol": "ZORA",
+      "name": "ZORA Protocol",
+      "days": 12.9,
+      "date": "2026-12-29",
+      "usd_m": 0.2,
+      "pct_supply": 1.17,
+      "big": true,
+      "category": "insiders"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 01:47",
+  "updated": "2026-12-17 01:15",
   "regime": "bear",
   "daily": {
     "start": 5000.0,
@@ -28,11 +28,11 @@
         "sym": "JSTUSDT",
         "side": "LONG",
         "entry": 0.11044,
-        "now": 0.15831,
+        "now": 0.15965,
         "stop": 0.11044,
-        "trail": 0.13805907,
+        "trail": 0.13868386,
         "rr": 2.0,
-        "uR": 47870000.0,
+        "uR": 49210000.0,
         "risk_pct": 15.1,
         "notional": 173.99,
         "reason": "เทรนด์ใหญ่ขึ้น(>EMA200) + close>EMA50 + MACD>0 + RSI7 overbought",

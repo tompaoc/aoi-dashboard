@@ -1,11 +1,7 @@
 {
-  "updated": "2026-12-21T01:23:07+00:00",
+  "updated": "2026-12-22T01:21:44+00:00",
   "etf": {
     "recent": [
-      {
-        "date": "07 Dec 2026",
-        "flow": 214.0
-      },
       {
         "date": "08 Dec 2026",
         "flow": 418.2
@@ -41,22 +37,26 @@
       {
         "date": "18 Dec 2026",
         "flow": 12.6
+      },
+      {
+        "date": "21 Dec 2026",
+        "flow": 9.7
       }
     ],
     "latest": {
-      "date": "18 Dec 2026",
-      "flow": 12.6
+      "date": "21 Dec 2026",
+      "flow": 9.7
     },
     "consec_outflow": 0,
     "outflow": false
   },
   "btcd": {
-    "btcd": 54.11,
+    "btcd": 53.03,
     "status": "alt-strong",
     "note": "< 56% — จังหวะ alts shoot แรง (เกณฑ์ครู)",
     "chg7": null,
     "n_hist": 1,
-    "total2": 0.783,
+    "total2": 0.799,
     "total2_chg7": null,
     "rotation": null,
     "ma10": null,
@@ -65,7 +65,7 @@
   },
   "event": null,
   "vix": {
-    "vix": 17.39,
+    "vix": 17.0,
     "status": "mid",
     "note": "🟡 กลางๆ (14-20)",
     "trend": "↓ คลายกังวล"

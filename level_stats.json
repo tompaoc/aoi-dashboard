@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:20:00+00:00",
+  "updated": "2026-12-24T01:18:22+00:00",
   "method": "swing-pivot reject/overshoot, Daily, WIN=10",
   "assets": {
     "SOLUSDT": {
@@ -30,13 +30,13 @@
     }
   },
   "ALL": {
-    "n_interactions": 5120,
-    "n_reject": 3941,
+    "n_interactions": 5121,
+    "n_reject": 3942,
     "n_break": 1179,
     "reject_rate": 0.77,
     "overshoot_median": 4.75,
     "overshoot_p75": 9.69,
     "overshoot_p90": 15.64,
-    "n_overshoot": 3598
+    "n_overshoot": 3599
   }
 }

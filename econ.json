@@ -1,28 +1,10 @@
 {
-  "updated": "2026-12-23T01:19:51+00:00",
+  "updated": "2026-12-24T01:18:12+00:00",
   "days_ahead": 30,
   "events": [
     {
-      "date": "2026-12-23",
-      "days": 0,
-      "code": "GDP",
-      "label": "GDP",
-      "forecast": 4.3,
-      "previous": 2.2,
-      "imminent": true
-    },
-    {
-      "date": "2026-12-23",
-      "days": 0,
-      "code": "PCE",
-      "label": "Core PCE (Fed ดูตัวนี้)",
-      "forecast": 0.2,
-      "previous": 0.3,
-      "imminent": true
-    },
-    {
       "date": "2027-01-05",
-      "days": 13,
+      "days": 12,
       "code": "ISM",
       "label": "ISM ภาคผลิต",
       "forecast": 55,
@@ -31,16 +13,16 @@
     },
     {
       "date": "2027-01-05",
-      "days": 13,
+      "days": 12,
       "code": "JOLTS",
       "label": "JOLTs ตำแหน่งงาน",
-      "forecast": 7.8,
+      "forecast": 7.75,
       "previous": 7.739,
       "imminent": false
     },
     {
       "date": "2027-01-07",
-      "days": 15,
+      "days": 14,
       "code": "ISM",
       "label": "ISM ภาคบริการ",
       "forecast": 55.2,
@@ -49,16 +31,16 @@
     },
     {
       "date": "2027-01-08",
-      "days": 16,
+      "days": 15,
       "code": "NFP",
       "label": "Non-Farm จ้างงาน",
-      "forecast": 63,
+      "forecast": 70,
       "previous": -6,
       "imminent": false
     },
     {
       "date": "2027-01-13",
-      "days": 21,
+      "days": 20,
       "code": "CPI",
       "label": "CPI เงินเฟ้อ",
       "forecast": null,
@@ -67,11 +49,20 @@
     },
     {
       "date": "2027-01-14",
-      "days": 22,
+      "days": 21,
       "code": "PPI",
       "label": "PPI ราคาผู้ผลิต",
       "forecast": null,
       "previous": -0.1,
+      "imminent": false
+    },
+    {
+      "date": "2027-01-15",
+      "days": 22,
+      "code": "RETAIL",
+      "label": "ยอดค้าปลีก",
+      "forecast": null,
+      "previous": 0,
       "imminent": false
     }
   ]

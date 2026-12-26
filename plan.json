@@ -1,61 +1,61 @@
 {
   "symbol": "BTCUSDT",
-  "price": 49447.29,
+  "price": 49914.33,
   "tfs": [
     {
       "tf": "4H",
-      "price": 49451.62,
-      "premium": 47114.56,
+      "price": 49920.53,
+      "premium": 47512.89,
       "above_premium": true,
       "macd_pos": true,
-      "macd": 804.7,
-      "macd_gap": 260.0,
+      "macd": 957.6,
+      "macd_gap": 112.9,
       "macd_widening": false,
-      "rsi": 65,
+      "rsi": 64,
       "rsi_ob": false,
       "rsi_os": false,
       "rsi_reject_ob": true,
-      "ema10": 48282.49,
-      "ema25": 47328.18,
-      "ema50": 46876.68,
+      "ema10": 49350.34,
+      "ema25": 48273.69,
+      "ema50": 47502.22,
       "trend": "up",
       "ma_cross": "golden"
     },
     {
       "tf": "Day",
-      "price": 49447.29,
-      "premium": 49715.92,
-      "above_premium": false,
+      "price": 49914.33,
+      "premium": 49763.83,
+      "above_premium": true,
       "macd_pos": false,
-      "macd": -2381.0,
-      "macd_gap": 1158.6,
+      "macd": -1989.5,
+      "macd_gap": 1234.1,
       "macd_widening": true,
-      "rsi": 48,
+      "rsi": 49,
       "rsi_ob": false,
       "rsi_os": false,
       "rsi_reject_ob": false,
-      "ema10": 47550.13,
-      "ema25": 49715.92,
-      "ema50": 55726.41,
+      "ema10": 48048.39,
+      "ema25": 49763.83,
+      "ema50": 55515.81,
       "trend": "down",
       "ma_cross": "death"
     },
     {
       "tf": "Week",
-      "price": 49451.62,
-      "premium": 66304.09,
+      "price": 49914.34,
+      "premium": 66339.69,
       "above_premium": false,
       "macd_pos": false,
-      "macd": -6628.5,
-      "macd_gap": -3355.5,
+      "macd": -6591.6,
+      "macd_gap": -3326.0,
       "macd_widening": true,
       "rsi": 32,
       "rsi_ob": false,
       "rsi_os": false,
       "rsi_reject_ob": false,
-      "ema10": 58133.92,
-      "ema25": 66304.09,
-      "ema50": 72291.1,
+      "ema10": 58218.05,
+      "ema25": 66339.69,
+      "ema50": 72309.24,
       "trend": "down",
       "ma_cross": "death"
     }
@@ -64,7 +64,7 @@
   "week_conditions": [
     {
       "n": 1,
-      "txt": "เบรค Premium Week (EMA25 $66,304)",
+      "txt": "เบรค Premium Week (EMA25 $66,340)",
       "ok": false
     },
     {
@@ -79,11 +79,11 @@
     }
   ],
   "week_confirm": "0/3",
-  "stage": "🔴 ก่อนด่าน 1 — ราคายังใต้ Day premium (relief rally ยังไม่ยืนยันอะไร)",
+  "stage": "🟡 ผ่านด่าน 1 (เบรค Day premium) — ต้องสะสมแรงไปเทส Week premium",
   "scenarios": [
     {
       "dir": "ขึ้น",
-      "if": "เบรค Day premium $49,716 + RSI overbought",
+      "if": "เบรค Day premium $49,764 + RSI overbought",
       "then": "มีโอกาสวิ่งเทส supply โซนบน (เช่น Week premium) ทีละ step"
     },
     {
@@ -150,8 +150,8 @@
           "t": "เหนือ"
         },
         {
-          "s": "bear",
-          "t": "ใต้"
+          "s": "bull",
+          "t": "เหนือ"
         },
         {
           "s": "bear",
@@ -198,11 +198,11 @@
       "cells": [
         {
           "s": "neutral",
-          "t": "65 reject ⚠️"
+          "t": "64 reject ⚠️"
         },
         {
           "s": "neutral",
-          "t": "48"
+          "t": "49"
         },
         {
           "s": "neutral",
@@ -212,93 +212,98 @@
     }
   ],
   "confluence": {
-    "bull": 4,
-    "bear": 8,
+    "bull": 5,
+    "bear": 7,
     "total": 15,
-    "bias": "bear",
-    "pct": 27
+    "bias": "mixed",
+    "pct": 33
   },
   "flips": [
     {
       "price": 42507.0,
-      "dist": -14.0,
+      "dist": -14.8,
       "role": "support"
     },
     {
       "price": 40832.87,
-      "dist": -17.4,
+      "dist": -18.2,
       "role": "support"
     },
     {
       "price": 51100.24,
-      "dist": 3.3,
+      "dist": 2.4,
       "role": "resistance"
     },
     {
       "price": 55130.0,
-      "dist": 11.5,
+      "dist": 10.4,
       "role": "resistance"
     },
     {
       "price": 57832.65,
-      "dist": 17.0,
+      "dist": 15.9,
       "role": "resistance"
     }
   ],
   "ladder_buy": [
     {
+      "name": "Day EMA25 (premium)",
+      "price": 49763.83,
+      "dist": -0.3
+    },
+    {
       "name": "4H EMA25 (เส้น trim)",
-      "price": 47328.18,
-      "dist": -4.3
+      "price": 48273.69,
+      "dist": -3.3
     }
   ],
   "ladder_trim": [
     {
-      "name": "Day EMA25 (premium)",
-      "price": 49715.92,
-      "dist": 0.5
-    },
-    {
       "name": "Swing high (Day)",
       "price": 51100.24,
-      "dist": 3.3
+      "dist": 2.4
     },
     {
       "name": "Day EMA50",
-      "price": 55726.41,
-      "dist": 12.7
+      "price": 55515.81,
+      "dist": 11.2
     },
     {
       "name": "Swing high (Day)",
       "price": 61500.0,
-      "dist": 24.4
+      "dist": 23.2
+    },
+    {
+      "name": "Swing high (Day)",
+      "price": 62248.91,
+      "dist": 24.7
     }
   ],
   "absorption": {
-    "buy_pct": 72,
+    "buy_pct": 75,
     "side": "buy",
-    "txt": "🟢 แรงซื้อครอง — ผู้ขายถูกดูดซับ (72% แรงเป็นเขียว)",
-    "run": 2,
+    "txt": "🟢 แรงซื้อครอง — ผู้ขายถูกดูดซับ (75% แรงเป็นเขียว)",
+    "run": 3,
     "run_dir": "ขึ้น",
-    "net10": 12.3
+    "net10": 11.3
   },
   "relay": {
     "rungs": [
       {
         "tf": "1H",
-        "rsi": 67,
+        "rsi": 60,
         "macd_pos": true,
         "state": "bull"
       },
       {
         "tf": "4H",
-        "rsi": 65,
+        "rsi": 64,
         "macd_pos": true,
         "state": "bull"
       },
       {
         "tf": "Day",
-        "rsi": 48,
+        "rsi": 49,
         "macd_pos": false,
         "state": "rej-os"
       },
@@ -317,13 +322,13 @@
   "behavior": {
     "respect": {
       "period": 25,
-      "pct": 0,
-      "touches": 1,
-      "holds": 0,
-      "above_pct": 2,
+      "pct": 50,
+      "touches": 2,
+      "holds": 1,
+      "above_pct": 5,
       "side": "support",
-      "value": 49715.92,
-      "dist_pct": 0.54
+      "value": 49763.83,
+      "dist_pct": -0.3
     },
     "active_line": {
       "period": 5,
@@ -332,58 +337,58 @@
       "holds": 26,
       "above_pct": 18,
       "side": "resistance",
-      "value": 48175.45,
-      "dist_pct": -2.57,
+      "value": 48857.26,
+      "dist_pct": -2.12,
       "tf": "Day"
     },
     "near_lines": [
       {
         "period": 5,
-        "pct": 62,
-        "touches": 21,
-        "holds": 13,
-        "above_pct": 65,
+        "pct": 83,
+        "touches": 24,
+        "holds": 20,
+        "above_pct": 72,
         "side": "support",
-        "value": 49206.74,
-        "dist_pct": -0.5,
+        "value": 49852.85,
+        "dist_pct": -0.12,
+        "tf": "1H"
+      },
+      {
+        "period": 10,
+        "pct": 67,
+        "touches": 12,
+        "holds": 8,
+        "above_pct": 72,
+        "side": "support",
+        "value": 49784.58,
+        "dist_pct": -0.26,
         "tf": "1H"
       },
       {
         "period": 25,
-        "pct": 67,
-        "touches": 3,
+        "pct": 50,
+        "touches": 4,
         "holds": 2,
-        "above_pct": 2,
+        "above_pct": 5,
         "side": "resistance",
-        "value": 49715.92,
-        "dist_pct": 0.54,
+        "value": 49763.83,
+        "dist_pct": -0.3,
         "tf": "Day"
       },
       {
-        "period": 10,
-        "pct": 70,
-        "touches": 23,
-        "holds": 16,
-        "above_pct": 78,
-        "side": "support",
-        "value": 49029.56,
-        "dist_pct": -0.85,
-        "tf": "1H"
-      },
-      {
         "period": 5,
-        "pct": 68,
-        "touches": 22,
+        "pct": 71,
+        "touches": 21,
         "holds": 15,
-        "above_pct": 55,
-        "side": "resistance",
-        "value": 48871.87,
-        "dist_pct": -1.17,
+        "above_pct": 60,
+        "side": "support",
+        "value": 49734.22,
+        "dist_pct": -0.37,
         "tf": "4H"
       }
     ],
     "drive": {
-      "bars": 4,
+      "bars": 5,
       "above": true
     },
     "exhaustion": {
@@ -400,16 +405,8 @@
       "txt": "No-trade zone — balance (ไม่มี TF ไหนเข้า OB/OS; RSI เข้า critical ไม่ได้)"
     },
     {
-      "icon": "🔄",
-      "txt": "Rebound-likely — ใต้ premium แต่ Day ยังไม่ oversold (panic sell ไม่เกิด)"
-    },
-    {
       "icon": "🟩",
-      "txt": "Imbalance midpoint (Day) $48,881 — โซน reaction ใต้ราคา (แท่งเขียวล้วนใหญ่ · 16 แท่งก่อน)"
-    },
-    {
-      "icon": "🥪",
-      "txt": "Sandwich (4H): แท่งวัดยันเหนือ filling = ฝั่งซื้อยังคุม → มีโอกาสเด้งเทสบน"
+      "txt": "Imbalance midpoint (Day) $48,881 — โซน reaction ใต้ราคา (แท่งเขียวล้วนใหญ่ · 17 แท่งก่อน)"
     }
   ],
   "grade": {
@@ -419,11 +416,11 @@
     "policy": "อ่อน — รอ setup ชัดกว่านี้ / อยู่เฉย"
   },
   "wickzone": {
-    "px": 49447.29,
+    "px": 49914.33,
     "supply": {
       "lo": 64947.35,
-      "hi": 65696.16,
-      "touches": 3
+      "hi": 65447.0,
+      "touches": 2
     },
     "demand": {
       "lo": 40832.87,
@@ -442,32 +439,26 @@
   "box": null,
   "week_derisk": {
     "below_ema10": true,
-    "ema10": 58133.92,
+    "ema10": 58218.05,
     "note": "⚠️ Week หลุด EMA10 — FOMO คนหมด (จุดถอย/ลด size เร็วกว่า cycle gate ราย month)"
   },
   "imbalance": {
-    "px": 49447.29,
+    "px": 49914.33,
     "nearest_below": {
       "mid": 48880.57,
       "lo": 47328.09,
       "hi": 50433.05,
       "dir": "up",
-      "age": 16
+      "age": 17
     },
     "nearest_above": {
       "mid": 66232.01,
       "lo": 64150.0,
       "hi": 68314.01,
       "dir": "down",
-      "age": 41
+      "age": 42
     }
   },
-  "sandwich": {
-    "state": "held-up",
-    "note": "แท่งวัดยันเหนือ filling = ฝั่งซื้อยังคุม → มีโอกาสเด้งเทสบน",
-    "fill_lo": 48363.14,
-    "fill_hi": 49212.94,
-    "fill_mid": 48788.04
-  },
+  "sandwich": null,
   "note": "Plan > Predict — เห็นโครงสร้าง แล้วเตรียม action ทั้ง 2 ทาง ไม่ใช่เดาทางเดียว"
 }
